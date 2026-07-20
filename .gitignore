@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tool config (machine-specific)
+.claude/
+
+# --- Stray Git-for-Windows portable install ---
+# OneDrive keeps re-syncing a portable Git installation into this folder. These
+# files are NOT part of this project and must never be committed. (The bundled
+# LICENSE.txt below is Git's GPL license, not this project's — see /LICENSE.)
+/bin/
+/cmd/
+/dev/
+/etc/
+/Git/
+/mingw64/
+/usr/
+/git-bash.exe
+/git-cmd.exe
+/ReleaseNotes.html
+/LICENSE.txt
+/unins000.dat
+/unins000.exe
+/unins000.msg

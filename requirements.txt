@@ -1,0 +1,8 @@
+# Runtime + test dependencies for the foodscan engine.
+# Kept deliberately minimal — standard library does the rest.
+#
+# rapidfuzz : fast, well-tested fuzzy string matching for the matcher. Avoids
+#             hand-rolling Levenshtein distance. (Only matching dependency.)
+# pytest    : test runner for the suite in tests/.
+rapidfuzz>=3.0
+pytest>=8.0

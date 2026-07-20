@@ -1,0 +1,21 @@
+# Minimal project metadata + pytest configuration.
+# We are not (yet) packaging foodscan for PyPI; this file exists mainly so pytest
+# can import the `foodscan` package from the repo root and so tooling has a home.
+
+[project]
+name = "foodscan"
+version = "0.1.0"
+description = "EU/US food-additive comparison engine (v0.1)."
+requires-python = ">=3.11"
+dependencies = ["rapidfuzz>=3.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+# Add the repo root to sys.path so `import foodscan` works without installing.
+pythonpath = ["."]
+testpaths = ["tests"]
+# Turn library warnings into test failures: if a record ever claims "verified"
+# without a source (or a severity drifts), the suite catches it.
+filterwarnings = ["error::UserWarning"]
